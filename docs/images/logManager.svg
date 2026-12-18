@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="176" viewBox="0 0 1000 176" role="img" aria-labelledby="title">
+  <title id="title">Log Manager</title>
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1" fill="#383843"/>
+    </pattern>
+    <linearGradient id="trace">
+      <stop stop-color="#e0474c" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ff676b"/>
+    </linearGradient>
+    <g id="routes" fill="none" stroke-width="2">
+      <path stroke="#353543" d="M0 28h126q10 0 18 8l19 19q8 8 18 8h46M0 148h126q10 0 18-8l19-19q8-8 18-8h46"/>
+      <path stroke="url(#trace)" d="M0 56h69q10 0 18 8l16 16q8 8 18 8h148"/>
+      <path stroke="#713238" d="M48 120h21q10 0 18-8l16-16q8-8 18-8"/>
+      <circle cx="269" cy="88" r="10" fill="#e0474c" opacity=".2"/>
+      <circle cx="269" cy="88" r="4" fill="#ff676b"/>
+      <circle cx="227" cy="63" r="3" fill="#555561"/>
+      <circle cx="227" cy="113" r="3" fill="#555561"/>
+    </g>
+  </defs>
+  <rect width="1000" height="176" rx="20" fill="#111117"/>
+  <rect width="1000" height="176" rx="20" fill="url(#dots)" opacity=".55"/>
+  <use xlink:href="#routes"/>
+  <use xlink:href="#routes" transform="translate(1000 176) rotate(180)"/>
+  <image x="297" y="44" width="88" height="88" xlink:href="data:image/png;base64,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"/>
+  <text x="398" y="105" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.8" fill="#fafafa">Log Manager</text>
+</svg>

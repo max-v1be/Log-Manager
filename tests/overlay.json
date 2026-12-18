@@ -1,0 +1,10 @@
+{
+    "Replace": {
+        "cmd/bot/botMain_test.go": "tests/testdata/botMain.go",
+        "internal/assets/webhookAvatar_test.go": "tests/testdata/webhookAvatar.go",
+        "internal/bot/botIntegration_test.go": "tests/testdata/botIntegration.go",
+        "internal/bot/botSession_test.go": "tests/testdata/botSession.go",
+        "internal/bot/channelModel_test.go": "tests/testdata/channelModel.go",
+        "internal/bot/releaseChecks_test.go": "tests/testdata/releaseChecks.go"
+    }
+}
